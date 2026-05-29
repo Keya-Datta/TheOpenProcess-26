@@ -103,6 +103,8 @@ closes, nothing is retained.
 ---
 
 ## Project structure
+
+```
 THE-OPEN-PROCESS/
 ├── arduino_code/
 │   └── ultrasonicSensor.ino   — sensor code, runs on Arduino
@@ -110,6 +112,7 @@ THE-OPEN-PROCESS/
 │   └── final_artefact.pde     — main Processing sketch
 ├── Iterations/                — development versions 1 through 3b
 └── README.md
+```
 
 ---
 
